@@ -3,11 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "node init && next dev",
+    "dev": "next dev",
     "test": "yarn e2e",
     "e2e": "yarn playwright test",
-    "build": "node init && next build",
-    "start": "node init && next start",
+    "build": "next build",
+    "start": "next start",
     "lint": "next lint --fix"
   },
   "dependencies": {

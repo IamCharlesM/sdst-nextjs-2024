@@ -19,12 +19,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/runtime@npm:^7.0.0, @babel/runtime@npm:^7.20.7, @babel/runtime@npm:^7.21.0, @babel/runtime@npm:^7.22.15, @babel/runtime@npm:^7.23.2, @babel/runtime@npm:^7.24.8":
+"@babel/runtime@npm:^7.0.0, @babel/runtime@npm:^7.20.7, @babel/runtime@npm:^7.21.0, @babel/runtime@npm:^7.22.15":
   version: 7.24.8
   resolution: "@babel/runtime@npm:7.24.8"
   dependencies:
     regenerator-runtime: ^0.14.0
   checksum: 6b1e4230580f67a807ad054720812bbefbb024cc2adc1159d050acbb764c4c81c7ac5f7a042c48f578987c5edc2453c71039268df059058e9501fa6023d764b0
+  languageName: node
+  linkType: hard
+
+"@babel/runtime@npm:^7.26.0, @babel/runtime@npm:^7.28.4":
+  version: 7.29.20
+  resolution: "@babel/runtime@npm:7.29.20"
+  checksum: 485ba56fd45212dba503ca849e399e0c02f59853a542b5371156bcc94253afc841ddc06ae63dee5d3e25579a845a299e185e5add1cf589a7378c261fff433905
   languageName: node
   linkType: hard
 
@@ -543,6 +550,76 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/auto_sdk_identity_authentication@npm:1.0.91":
+  version: 1.0.91
+  resolution: "@wix/auto_sdk_identity_authentication@npm:1.0.91"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.32
+    "@wix/sdk-types": ^1.17.12
+  checksum: 014ee7b7c348228d6b5dacf44d87eada72d098fcc4163937ff2adf6600a3999ef80d3fe5a31a6801fcee3e6168f93e693d61dd7ef62f7f49a9acbc7848f00c3b
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_identity_connection@npm:1.0.11":
+  version: 1.0.11
+  resolution: "@wix/auto_sdk_identity_connection@npm:1.0.11"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.32
+    "@wix/sdk-types": ^1.17.12
+  checksum: 7f1af058eb28d96bbb22cacf2560695bf9cdc7188cb3364b1fea4d32fa257fec9aae8ea79e6bc4a2195e7ebf89f84ba2c9da03ec842c51053eaf73f3a53fa196
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_identity_oauth@npm:1.0.75":
+  version: 1.0.75
+  resolution: "@wix/auto_sdk_identity_oauth@npm:1.0.75"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.32
+    "@wix/sdk-types": ^1.17.12
+  checksum: 0910a7fe9adca86fbe43b942ce575a9b095ba35a9b7175f8a63eefec5f7f96057fe735691e8ef3c051bf480418c46dc1ec17abdaa3ce16c4fb45843250aa5847
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_identity_recovery@npm:1.0.68":
+  version: 1.0.68
+  resolution: "@wix/auto_sdk_identity_recovery@npm:1.0.68"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.32
+    "@wix/sdk-types": ^1.17.12
+  checksum: 70d5bc1e120125c0cbf0429e30d6f6ba4ea206ddbc7507bd614ac86568831329c7e63204eb6bd956fd7c770567d088d8623d7f35c75a27faa22fcaa57056978d
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_identity_sign-on-policy@npm:1.0.15":
+  version: 1.0.15
+  resolution: "@wix/auto_sdk_identity_sign-on-policy@npm:1.0.15"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.32
+    "@wix/sdk-types": ^1.17.12
+  checksum: bc00268f2f10896f9bfa250ad785cacdd5167b9ef6e4a6ea3c0c63cde90b9a06d4d026166f5414cc51c2f0fccb6313795f63c49f5719efec67a209937167d14e
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_identity_verification@npm:1.0.67":
+  version: 1.0.67
+  resolution: "@wix/auto_sdk_identity_verification@npm:1.0.67"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.32
+    "@wix/sdk-types": ^1.17.12
+  checksum: 4152211e25932ffc3e5f0649b4e08e3281860fb46bc1250eb38bac409153c2d1d88cece47418bbf07fbe7b2b206f32819d705e0c07e36a031d8c889244d3e889
+  languageName: node
+  linkType: hard
+
+"@wix/auto_sdk_redirects_redirects@npm:1.0.67":
+  version: 1.0.67
+  resolution: "@wix/auto_sdk_redirects_redirects@npm:1.0.67"
+  dependencies:
+    "@wix/sdk-runtime": ^1.0.32
+    "@wix/sdk-types": ^1.17.12
+  checksum: 9a283d1ffa9d67774eed10f8642832676625b0aa551318ab8945b3975a972f04e1504946f0ac32f67df41d0fb85ac0dde7a69fdc6168415da94a46caa58f4c8f
+  languageName: node
+  linkType: hard
+
 "@wix/bookings@npm:^1.0.136":
   version: 1.0.426
   resolution: "@wix/bookings@npm:1.0.426"
@@ -707,6 +784,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@wix/error-handler-types@npm:^1.19.0":
+  version: 1.20.0
+  resolution: "@wix/error-handler-types@npm:1.20.0"
+  dependencies:
+    "@babel/runtime": ^7.28.4
+  checksum: 4d5cf7b39a18f6617350f1854237108113a29966bb5e5e11e20ffa5ee51c3f93869dc6e9c52acf378189d19e0b3848f904e469ca6d25dcd57e0e2af03d367207
+  languageName: node
+  linkType: hard
+
 "@wix/filter-builder@npm:^1.0.39":
   version: 1.0.39
   resolution: "@wix/filter-builder@npm:1.0.39"
@@ -718,73 +804,27 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@wix/identity@npm:^1.0.78":
-  version: 1.0.80
-  resolution: "@wix/identity@npm:1.0.80"
+"@wix/identity@npm:^1.0.204":
+  version: 1.0.289
+  resolution: "@wix/identity@npm:1.0.289"
   dependencies:
-    "@wix/identity_authentication": 1.0.10
-    "@wix/identity_oauth": 1.0.8
-    "@wix/identity_recovery": 1.0.8
-    "@wix/identity_verification": 1.0.8
-  checksum: 3dd870d39b4aca225127150cc59c240b7ee40e392f2dabcbcb975c43090d5c1c61b07dd0ca473417da5818d769b6e0bc8f84946f75e29463539d49b45b6d0ee9
+    "@wix/auto_sdk_identity_authentication": 1.0.91
+    "@wix/auto_sdk_identity_connection": 1.0.11
+    "@wix/auto_sdk_identity_oauth": 1.0.75
+    "@wix/auto_sdk_identity_recovery": 1.0.68
+    "@wix/auto_sdk_identity_sign-on-policy": 1.0.15
+    "@wix/auto_sdk_identity_verification": 1.0.67
+  checksum: 53e4dd93c18b5050b3330e7a3d0e07e230ae5c4374758a7dec0c0121325623ab4b7753fbdf7c17c78d20de8e0c303e3260b20921e64f7caf18c6e1c9c7a6eeb0
   languageName: node
   linkType: hard
 
-"@wix/identity_authentication@npm:1.0.10":
-  version: 1.0.10
-  resolution: "@wix/identity_authentication@npm:1.0.10"
+"@wix/image-kit@npm:^1.114.0":
+  version: 1.132.0
+  resolution: "@wix/image-kit@npm:1.132.0"
   dependencies:
-    "@wix/metro-runtime": ^1.1528.0
-    "@wix/motion-edm-autogen-query-wrapper": ^1.0.37
-    "@wix/sdk-runtime": ^0.2.10
-    "@wix/sdk-types": ^1.5.11
-  checksum: ec36c71c4f602694ced0f3f8622409016a1644d1a55ab373cfc36258c618a501c9ecfea147d797f05b9e31349e38a0e1221dbe998f17d75b8e67cf2bf1f9da32
-  languageName: node
-  linkType: hard
-
-"@wix/identity_oauth@npm:1.0.8":
-  version: 1.0.8
-  resolution: "@wix/identity_oauth@npm:1.0.8"
-  dependencies:
-    "@wix/metro-runtime": ^1.1528.0
-    "@wix/motion-edm-autogen-query-wrapper": ^1.0.37
-    "@wix/sdk-runtime": ^0.2.10
-    "@wix/sdk-types": ^1.5.11
-  checksum: e22d55823f84052eff3a5afa53d1e3df885d06e82c01ff8f1d726e8d235aa24546cbcff6242895287cc04c7d5a1a06a7417008928847d0165e9b090cfbb98325
-  languageName: node
-  linkType: hard
-
-"@wix/identity_recovery@npm:1.0.8":
-  version: 1.0.8
-  resolution: "@wix/identity_recovery@npm:1.0.8"
-  dependencies:
-    "@wix/metro-runtime": ^1.1528.0
-    "@wix/motion-edm-autogen-query-wrapper": ^1.0.37
-    "@wix/sdk-runtime": ^0.2.10
-    "@wix/sdk-types": ^1.5.11
-  checksum: d38b9cff63c2be2c085107b5177d12cfe4a45f57f03b45ee1cf8608123cf5517324e01d6b007dd47726461d2615f81c3cdee1c21ef7cc2659e1aff9e5c6eab27
-  languageName: node
-  linkType: hard
-
-"@wix/identity_verification@npm:1.0.8":
-  version: 1.0.8
-  resolution: "@wix/identity_verification@npm:1.0.8"
-  dependencies:
-    "@wix/metro-runtime": ^1.1528.0
-    "@wix/motion-edm-autogen-query-wrapper": ^1.0.37
-    "@wix/sdk-runtime": ^0.2.10
-    "@wix/sdk-types": ^1.5.11
-  checksum: e28a1dbca153c2968c5d4a4c05be29ab5f08e932dbbe79fa18e8ded7a2d06a064b537b3a45dad48815a4f52ef0d97b1cf813d2d32d6703cc3dd80a64cb8bf3b1
-  languageName: node
-  linkType: hard
-
-"@wix/image-kit@npm:^1.73.0":
-  version: 1.74.0
-  resolution: "@wix/image-kit@npm:1.74.0"
-  dependencies:
-    "@babel/runtime": ^7.24.8
-    tslib: ^2.6.3
-  checksum: b602414448675a2440c8114cc6190b1d6bee71dead9683689bca1a87c073f704783e3edf83f3e8bda7a0da78b98fb08c110a94ed86d4967221d9e13084adba5b
+    "@babel/runtime": ^7.26.0
+    tslib: ^2.8.1
+  checksum: e0e3eab13d6d55ebe1581d3940871546cbd49f96eb03a17b93b735d0f6c8433b2af10d116813dba29f7493ef9d57d0764201757bcfeedc4493d7807ab830591e
   languageName: node
   linkType: hard
 
@@ -844,7 +884,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@wix/metro-runtime@npm:^1.1528.0, @wix/metro-runtime@npm:^1.1696.0":
+"@wix/metro-runtime@npm:^1.1696.0":
   version: 1.1697.0
   resolution: "@wix/metro-runtime@npm:1.1697.0"
   dependencies:
@@ -857,6 +897,13 @@ __metadata:
     long: ^4.0.0
     querystring: ^0.2.1
   checksum: 82d3bb345b000568f6f745216b17f8d6410660155a4d187ee7135b2c4175a45d9de29012625b963abb0cd39b495cceeefebe72cdd323b3051228831dbeb9f8ed
+  languageName: node
+  linkType: hard
+
+"@wix/monitoring-types@npm:^1.1.0":
+  version: 1.1.0
+  resolution: "@wix/monitoring-types@npm:1.1.0"
+  checksum: 5e151a8a2acb164c452487b2e7adbd84a6466d42645da9fc8f8463c6ad14d2e95b621bf4863dfa2fd8d0c23877c4d47925a791493a67cb6542720ca0bb87f084
   languageName: node
   linkType: hard
 
@@ -1009,12 +1056,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@wix/redirects@npm:^1.0.13, @wix/redirects@npm:^1.0.41":
+"@wix/redirects@npm:^1.0.13":
   version: 1.0.50
   resolution: "@wix/redirects@npm:1.0.50"
   dependencies:
     "@wix/redirects_redirects": 1.0.20
   checksum: 6b86c9bba2ec9a7861bf55dd2de07d50da7c2cb73669d62d1799791355e64fac8e4f585becea9e45fa9fc14738e9f843602a492f3a28b5083f7eb86903bc5739
+  languageName: node
+  linkType: hard
+
+"@wix/redirects@npm:^1.0.70":
+  version: 1.0.139
+  resolution: "@wix/redirects@npm:1.0.139"
+  dependencies:
+    "@wix/auto_sdk_redirects_redirects": 1.0.67
+  checksum: c7173dd966eee4c51de6f17b1b76a022b8bd5058c918cd2025921cad05f2095921b57feed0ed70e114b148c1317b2926d24a729fba596e557d6a20a3186fa3a9
   languageName: node
   linkType: hard
 
@@ -1030,14 +1086,33 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@wix/sdk-context@npm:^0.0.1":
+"@wix/sdk-context@npm:0.0.1, @wix/sdk-context@npm:^0.0.1":
   version: 0.0.1
   resolution: "@wix/sdk-context@npm:0.0.1"
   checksum: 62b65cdeb372d5f409328df365a860338d224d6aa9b6203cd7eef693df2a6aa7ba6edb990469022a00d0acb3509fd72efa78441550afe06e6651973401bbb3e4
   languageName: node
   linkType: hard
 
-"@wix/sdk-runtime@npm:0.3.11, @wix/sdk-runtime@npm:^0.3.11":
+"@wix/sdk-runtime@npm:1.0.32, @wix/sdk-runtime@npm:^1.0.32":
+  version: 1.0.32
+  resolution: "@wix/sdk-runtime@npm:1.0.32"
+  dependencies:
+    "@wix/sdk-context": 0.0.1
+    "@wix/sdk-types": ^1.17.12
+  checksum: e4270cd87c86b05c8153f157ccdcdc26f489d9dc863029444b9a06962eb961ce3389dc33787f38b8c454bc0fe02f7be344850cf566d54978dec1715e38b8cb71
+  languageName: node
+  linkType: hard
+
+"@wix/sdk-runtime@npm:^0.2.12":
+  version: 0.2.12
+  resolution: "@wix/sdk-runtime@npm:0.2.12"
+  dependencies:
+    "@wix/sdk-types": ^1.7.0
+  checksum: 9f116186f891e16d439da2bbbac0f94876deb21c73b8ddf0a533454bfac9283dafc7a00117d075990b12dd5362b45be5905f31184d7b3893a5c25bde1d2f2c33
+  languageName: node
+  linkType: hard
+
+"@wix/sdk-runtime@npm:^0.3.11":
   version: 0.3.11
   resolution: "@wix/sdk-runtime@npm:0.3.11"
   dependencies:
@@ -1047,16 +1122,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@wix/sdk-runtime@npm:^0.2.10, @wix/sdk-runtime@npm:^0.2.12":
-  version: 0.2.12
-  resolution: "@wix/sdk-runtime@npm:0.2.12"
+"@wix/sdk-types@npm:1.17.12, @wix/sdk-types@npm:^1.17.12":
+  version: 1.17.12
+  resolution: "@wix/sdk-types@npm:1.17.12"
   dependencies:
-    "@wix/sdk-types": ^1.7.0
-  checksum: 9f116186f891e16d439da2bbbac0f94876deb21c73b8ddf0a533454bfac9283dafc7a00117d075990b12dd5362b45be5905f31184d7b3893a5c25bde1d2f2c33
+    "@wix/error-handler-types": ^1.19.0
+    "@wix/monitoring-types": ^1.1.0
+    type-fest: ^4.41.0
+  checksum: 431eeb904b216bbd4a4b52eef35dfbba0cfd44774f51b5db618d421ea455f7a3d7045e557963bb2ea337b398f08177d5cf87a4d13229f8d39a81bfc45d7cea49
   languageName: node
   linkType: hard
 
-"@wix/sdk-types@npm:^1.5.11, @wix/sdk-types@npm:^1.7.0, @wix/sdk-types@npm:^1.7.1, @wix/sdk-types@npm:^1.9.2":
+"@wix/sdk-types@npm:^1.7.0, @wix/sdk-types@npm:^1.7.1, @wix/sdk-types@npm:^1.9.2":
   version: 1.9.2
   resolution: "@wix/sdk-types@npm:1.9.2"
   checksum: ec7c64ebbf6dc2c15dcf9d891dc0dc8fc4e206219e1395d52b9ef7b151810f3c2ff6b222b629ea93a4705b55ef9d8eb72df8ba0f733c625f66442551ef07448c
@@ -1064,26 +1141,22 @@ __metadata:
   linkType: hard
 
 "@wix/sdk@npm:^1.5.0":
-  version: 1.12.7
-  resolution: "@wix/sdk@npm:1.12.7"
+  version: 1.21.20
+  resolution: "@wix/sdk@npm:1.21.20"
   dependencies:
-    "@babel/runtime": ^7.23.2
-    "@wix/identity": ^1.0.78
-    "@wix/image-kit": ^1.73.0
-    "@wix/redirects": ^1.0.41
-    "@wix/sdk-context": ^0.0.1
-    "@wix/sdk-runtime": 0.3.11
-    "@wix/sdk-types": ^1.9.2
-    crypto-js: ^4.2.0
+    "@wix/identity": ^1.0.204
+    "@wix/image-kit": ^1.114.0
+    "@wix/redirects": ^1.0.70
+    "@wix/sdk-context": 0.0.1
+    "@wix/sdk-runtime": 1.0.32
+    "@wix/sdk-types": 1.17.12
     graphql: ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
-    jose: ^5.2.1
-    pkce-challenge: ^3.1.0
-    querystring: ^0.2.1
-    type-fest: ^4.9.0
+    jose: ^5.10.0
+    type-fest: ^4.41.0
   dependenciesMeta:
     graphql:
       optional: true
-  checksum: f33db0946494c04eb116e9ec2bb39d54f92f3c683aed3a2cbf9dbc9a16733625531fec46287aa863a152ae885d87c9aa54957557bd85d1085fcc74bedf559314
+  checksum: 69c2fa43f322c38a34762c2513d730ffa2583c5970e91668147ca92f6a5fec20a66cd7ca7449cb92ad3631e6ee3ed91a58730036f0f0c1aa7549ce464b79f599
   languageName: node
   linkType: hard
 
@@ -1664,13 +1737,6 @@ __metadata:
     shebang-command: ^2.0.0
     which: ^2.0.1
   checksum: 671cc7c7288c3a8406f3c69a3ae2fc85555c04169e9d611def9a675635472614f1c0ed0ef80955d5b6d4e724f6ced67f0ad1bb006c2ea643488fcfef994d7f52
-  languageName: node
-  linkType: hard
-
-"crypto-js@npm:^4.1.1, crypto-js@npm:^4.2.0":
-  version: 4.2.0
-  resolution: "crypto-js@npm:4.2.0"
-  checksum: f051666dbc077c8324777f44fbd3aaea2986f198fe85092535130d17026c7c2ccf2d23ee5b29b36f7a4a07312db2fae23c9094b644cc35f7858b1b4fcaf27774
   languageName: node
   linkType: hard
 
@@ -3338,10 +3404,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jose@npm:^5.2.1":
-  version: 5.2.2
-  resolution: "jose@npm:5.2.2"
-  checksum: d23def3c1df8aae1ae59d1c027a073804034fe8b971dafe51f0452ca8f6eb7e5cd3e3c90b6e544776443e01e58c8f8eefbd1984dbcde378e693e0ebbd176584d
+"jose@npm:^5.10.0":
+  version: 5.10.0
+  resolution: "jose@npm:5.10.0"
+  checksum: e80965ef3ab47baafac3517f53fa9c74b948b57690de524f51320c314cd545ef51ec7b18761605d58fb5965b7c5e12b2bb6ddae87a6ccf55e3f4ad077347d8d7
   languageName: node
   linkType: hard
 
@@ -4188,15 +4254,6 @@ __metadata:
   version: 4.0.5
   resolution: "pirates@npm:4.0.5"
   checksum: c9994e61b85260bec6c4fc0307016340d9b0c4f4b6550a957afaaff0c9b1ad58fbbea5cfcf083860a25cb27a375442e2b0edf52e2e1e40e69934e08dcc52d227
-  languageName: node
-  linkType: hard
-
-"pkce-challenge@npm:^3.1.0":
-  version: 3.1.0
-  resolution: "pkce-challenge@npm:3.1.0"
-  dependencies:
-    crypto-js: ^4.1.1
-  checksum: 155b532634a24df95b870b3b956640d02604df7119013e1f5436773ae0e49bb1d7ff9528f770f6a3bca0b60f4b36d0395b8b7f62655f1aa228f9b86e65ede4d3
   languageName: node
   linkType: hard
 
@@ -5109,10 +5166,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tslib@npm:^2.0.0, tslib@npm:^2.0.3, tslib@npm:^2.4.0, tslib@npm:^2.5.0, tslib@npm:^2.6.2, tslib@npm:^2.6.3":
+"tslib@npm:^2.0.0, tslib@npm:^2.0.3, tslib@npm:^2.4.0, tslib@npm:^2.5.0, tslib@npm:^2.6.2":
   version: 2.6.3
   resolution: "tslib@npm:2.6.3"
   checksum: 74fce0e100f1ebd95b8995fbbd0e6c91bdd8f4c35c00d4da62e285a3363aaa534de40a80db30ecfd388ed7c313c42d930ee0eaf108e8114214b180eec3dbe6f5
+  languageName: node
+  linkType: hard
+
+"tslib@npm:^2.8.1":
+  version: 2.9.1
+  resolution: "tslib@npm:2.9.1"
+  checksum: 40f590cef617a6ad220ac521a0dd8b8c48faf1494468c195c792dc212b293260b7606ffd505aa52328a07954304e5c2631eb8f884034db2286a98efd1aa1686f
   languageName: node
   linkType: hard
 
@@ -5132,10 +5196,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"type-fest@npm:^4.9.0":
-  version: 4.9.0
-  resolution: "type-fest@npm:4.9.0"
-  checksum: 73383de23237b399a70397a53101152548846d919aebcc7d8733000c6c354dc2632fe37c4a70b8571b79fdbfa099e2d8304c5ac56b3254780acff93e4c7a797f
+"type-fest@npm:^4.41.0":
+  version: 4.41.0
+  resolution: "type-fest@npm:4.41.0"
+  checksum: 7055c0e3eb188425d07403f1d5dc175ca4c4f093556f26871fe22041bc93d137d54bef5851afa320638ca1379106c594f5aa153caa654ac1a7f22c71588a4e80
   languageName: node
   linkType: hard
 
